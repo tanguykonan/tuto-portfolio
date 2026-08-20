@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de LoukouMan - Développeur Full-Stack">
+  <title>LoukouMan - Portfolio Développeur</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="conteneur nav__interieur">
+      <a href="#" class="nav__logo">LOGO</a>
+      <ul class="nav__liens">
+        <li><a href="#a-propos" class="nav__lien">À propos</a></li>
+        <li><a href="#competences" class="nav__lien">Compétences</a></li>
+        <li><a href="#projets" class="nav__lien">Projets</a></li>
+        <li><a href="#contact" class="nav__lien">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="hero" class="hero">
+      <div class="conteneur">
+        <div class="hero__contenu">
+          <p class="hero__salutation animer">Bonjour, je m'appel</p>
+          <h1 class="hero__titre animer animer--delai-1">LoukouMan</h1>
+          <p class="hero__role animer animer--delai-2">Developpeur Full-Stack</p>
+          <p class="hero__description animer animer--delai-3">
+            Lorem, ipsum dolor sit amet consectetur
+            adipisicing elit. Sapiente dolore expedita explicabo nihil mollitia? Totam voluptas quia
+            cupiditate, dolore eos iste? Dolorum fuga facere eligendi commodi ducimus vero. Cumque,
+            voluptatibus.
+          </p>
+          <div class="hero__actions animer animer--delai-4">
+            <a href="#projets" class="bouton">Voir mes projets</a>
+            <a href="#contact" class="bouton bouton--contour">Me contacter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="a-propos" class="a-propos">
+      <div class="conteneur">
+        <div class="a-propos__grille">
+
+          <div class="a-propos__photo-conteneur">
+            <img src="./image.png" alt="Photo de profil" class="a-propos__photo" width="400" height="400">
+          </div>
+
+          <div class="a-propos__texte">
+            <span class="etiquette-section">A propos</span>
+            <h2 class="titre-section">Qui suis-je ?</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, amet! Corporis enim
+              deleniti, perspiciatis repellat omnis in accusantium fugit, impedit quas vero ut
+              consequatur, ullam doloremque architecto doloribus beatae ducimus.
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quae eligendi sunt
+              obcaecati eaque, sint dolore, commodi dolores reprehenderit voluptatem officiis laboriosam
+              ducimus repellat praesentium! Molestias repudiandae quaerat assumenda? Earum?
+            </p>
+
+            <div class="a-propos__stats">
+              <div class="stat">
+                <p class="stat__nombre">3 ans</p>
+                <p class="stat__label">Expériences</p>
+              </div>
+              <div class="stat">
+                <p class="stat__nombre">24</p>
+                <p class="stat__label">Projets livrés</p>
+              </div>
+              <div class="stat">
+                <p class="stat__nombre">9</p>
+                <p class="stat__label">Clients satisfaits</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="competences" class="competences">
+      <div class="conteneur">
+        <span class="etiquette-section">Compétences</span>
+        <h2 class="titre-section">Ce que je maitrise</h2>
+        <div class="competences__grille">
+
+          <div class="competence-carte">
+            <h3 class="competence-carte__titre">Intégration Web</h3>
+            <ul class="competence-carte__liste">
+              <li><span class="pastille">HTML5</span></li>
+              <li><span class="pastille">CSS3</span></li>
+              <li><span class="pastille">Flexbox</span></li>
+              <li><span class="pastille">CSS Grid</span></li>
+              <li><span class="pastille">Responsive</span></li>
+            </ul>
+          </div>
+
+          <div class="competence-carte">
+            <h3 class="competence-carte__titre">JavaScript</h3>
+            <ul class="competence-carte__liste">
+              <li><span class="pastille">ES6</span></li>
+              <li><span class="pastille">DOM</span></li>
+              <li><span class="pastille">Fetch API</span></li>
+              <li><span class="pastille">React</span></li>
+              <li><span class="pastille">TypeScript</span></li>
+            </ul>
+          </div>
+
+          <div class="competence-carte">
+            <h3 class="competence-carte__titre">Outils et Méthodes</h3>
+            <ul class="competence-carte__liste">
+              <li><span class="pastille">Git</span></li>
+              <li><span class="pastille">Figma</span></li>
+              <li><span class="pastille">VS Code</span></li>
+              <li><span class="pastille">Accessibilité</span></li>
+              <li><span class="pastille">SEO</span></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="projets">
+      <div class="conteneur">
+        <div class="projets__en-tete">
+          <div>
+            <span class="etiquette-section">Projets</span>
+            <h2 class="titre-section">Mes réalisations</h2>
+          </div>
+          <a href="#" class="bouton bouton--contour">Voir tout</a>
+        </div>
+
+        <div class="projets__grille">
+
+          <article class="projet-carte">
+            <div class="projet-carte__image" role="img" aria-label="Aperçu boutique en ligne"></div>
+            <div class="projet-carte__corps">
+              <div class="projet-carte__tags">
+                <span class="pastille">HTML</span>
+                <span class="pastille">CSS</span>
+                <span class="pastille">JavaScript</span>
+              </div>
+              <h3 class="projet-carte__titre">Boutique en ligne</h3>
+              <p class="projet-carte__description">
+                Interface e-commerce avec panier, filtres et fiche produit.
+              </p>
+              <div class="projet-carte__liens">
+                <a href="#" class="projet-carte__lien">Démo en ligne</a>
+                <a href="#" class="projet-carte__lien">Code source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projet-carte">
+            <div class="projet-carte__image" role="img" aria-label="Aperçu blog"></div>
+            <div class="projet-carte__corps">
+              <div class="projet-carte__tags">
+                <span class="pastille">HTML</span>
+                <span class="pastille">CSS</span>
+              </div>
+              <h3 class="projet-carte__titre">Blog Typographique</h3>
+              <p class="projet-carte__description">
+                Template de blog centré sur la lisibilité, sans framework.
+              </p>
+              <div class="projet-carte__liens">
+                <a href="#" class="projet-carte__lien">Démo en ligne</a>
+                <a href="#" class="projet-carte__lien">Code source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projet-carte">
+            <div class="projet-carte__image" role="img" aria-label="Aperçu dashboard"></div>
+            <div class="projet-carte__corps">
+              <div class="projet-carte__tags">
+                <span class="pastille">React</span>
+                <span class="pastille">CSS</span>
+              </div>
+              <h3 class="projet-carte__titre">Dashboard Analytics</h3>
+              <p class="projet-carte__description">
+                Tableau de bord avec graphiques et navigation latérale responsive.
+              </p>
+              <div class="projet-carte__liens">
+                <a href="#" class="projet-carte__lien">Démo en ligne</a>
+                <a href="#" class="projet-carte__lien">Code source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projet-carte">
+            <div class="projet-carte__image" role="img" aria-label="Aperçu app météo"></div>
+            <div class="projet-carte__corps">
+              <div class="projet-carte__tags">
+                <span class="pastille">JavaScript</span>
+                <span class="pastille">API</span>
+                <span class="pastille">CSS</span>
+              </div>
+              <h3 class="projet-carte__titre">App Météo</h3>
+              <p class="projet-carte__description">
+                Prévisions sur 5 jours via API externe, avec animations CSS.
+              </p>
+              <div class="projet-carte__liens">
+                <a href="#" class="projet-carte__lien">Démo en ligne</a>
+                <a href="#" class="projet-carte__lien">Code source</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="conteneur">
+        <div class="contact__contenu">
+          <span class="etiquette-section">Contact</span>
+          <h2 class="titre-section">Travaillons ensemble</h2>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo, debitis aliquam cupiditate possimus
+            iure ex. Eum veniam magni, quae libero, sint officia quaerat eligendi repudiandae doloremque ipsa
+            quia, voluptate est.
+          </p>
+
+          <form class="formulaire" action="#" method="post" novalidate>
+            <div class="formulaire__groupe">
+              <label for="nom" class="formulaire__label">Votre nom</label>
+              <input type="text" id="nom" name="nom" class="formulaire__champ"
+                     placeholder="Votre nom" autocomplete="name" required>
+            </div>
+
+            <div class="formulaire__groupe">
+              <label for="email" class="formulaire__label">Votre adresse email</label>
+              <input type="email" id="email" name="email" class="formulaire__champ"
+                     placeholder="nom@exemple.com" autocomplete="email" required>
+            </div>
+
+            <div class="formulaire__groupe">
+              <label for="objet" class="formulaire__label">Objet</label>
+              <input type="text" id="objet" name="objet" class="formulaire__champ"
+                     placeholder="Sujet de votre message">
+            </div>
+
+            <div class="formulaire__groupe">
+              <label for="message" class="formulaire__label">Votre message</label>
+              <textarea id="message" name="message" class="formulaire__zone"
+                        placeholder="Votre message..." rows="5" required></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="bouton formulaire__bouton">Envoyer</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="conteneur footer__interieur">
+      <p class="footer__copyright">© 2026 LoukouMan - Tous droits réservés</p>
+      <nav class="footer__reseaux" aria-label="Réseaux sociaux">
+        <a href="#" class="footer__reseau" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#" class="footer__reseau" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#" class="footer__reseau" target="_blank" rel="noopener noreferrer">Discord</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+
+</html>
